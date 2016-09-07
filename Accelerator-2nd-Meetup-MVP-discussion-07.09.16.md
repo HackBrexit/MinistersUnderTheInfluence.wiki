@@ -1,0 +1,37 @@
+Hack Brexit notes:
+-Lobbying organisations release quarterly data on a 2-3 year process
+-Every quarter 
+-Relevant information in a database that can be formatted
+-2 sources: data.gov.uk  &.gov.uk
+-4 titles at the top are always generic 
+-Every entry point will need human analysers- for every entry point we can find 
+-Take 25 departments for minister meetings 
+-URI- universal resource identifier 
+
+
+Epic:
+
+1. Write a proof of point script (anonymous machine to script) Collect Ministerial Meetings: (Momo)
+-Search “Ministerial meetings” on .gov.uk
+-Data collection 
+-Ministerial meetings data collection 
+-Site, CS, 
+-..gov.uk 
+-Transparency data 
+-15
+
+2. Properties for metadata:
+3. Ministry (15)
+4. Quarter to which document applies 
+5. Year 
+6. Title 
+
+Output CSV file with factual download URL 
+
+3. Store - Rack space server- shell account  (TBC?) (Alex/Momo)
+-No database but a CSV file?
+
+4. Jo -look at same website & find a pattern to autommate- look at internal structure of CSV files & how to extract that data
+5. Annett - looking at C3/D3 force charts 
+
+
