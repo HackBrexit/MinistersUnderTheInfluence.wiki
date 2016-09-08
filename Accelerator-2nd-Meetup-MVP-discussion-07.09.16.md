@@ -26,6 +26,7 @@
 * Title 
 
 **Output CSV file with factual download URL**
+* CSV file to JSON (?) for next sprint
 
 3. Store- Rack space server- shell account  (TBC?) (Alex/Momo)
 * No database but a CSV file?
