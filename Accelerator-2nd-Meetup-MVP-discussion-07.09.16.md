@@ -25,7 +25,7 @@
 * Year 
 * Title 
 
-**Output CSV file with factual download URL **
+**Output CSV file with factual download URL**
 
 3. Store- Rack space server- shell account  (TBC?) (Alex/Momo)
 * No database but a CSV file?
