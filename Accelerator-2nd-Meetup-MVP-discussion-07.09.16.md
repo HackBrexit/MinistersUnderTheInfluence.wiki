@@ -9,7 +9,7 @@
 * URI- universal resource identifier 
 
 
-****Epic:****
+**Epic:**
 1. Write a proof of point script (anonymous machine to script) Collect Ministerial Meetings: (Momo)
 * Search “Ministerial meetings” on .gov.uk
 * Data collection 
@@ -20,15 +20,15 @@
 * 15
 
 **Properties for metadata:**
-3. Ministry (15)
-4. Quarter to which document applies 
-5. Year 
-6. Title 
+*  Ministry (15)
+* Quarter to which document applies 
+* Year 
+* Title 
 
 **Output CSV file with factual download URL **
 
-3. Store - Rack space server- shell account  (TBC?) (Alex/Momo)
--No database but a CSV file?
+3. Store- Rack space server- shell account  (TBC?) (Alex/Momo)
+* No database but a CSV file?
 
 4. Jo -look at same website & find a pattern to autommate- look at internal structure of CSV files & how to extract that data
 5. Annett - looking at C3/D3 force charts 
