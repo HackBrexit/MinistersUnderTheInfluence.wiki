@@ -28,13 +28,20 @@
 **Output CSV file with factual download URL**
 * CSV file to JSON (?) for next sprint
 
-3. Store- Rack space server- shell account  (TBC?) (Alex/Momo)
+3. 
+* Store- Rack space server- shell account  (TBC?) (Alex/Momo)
 * No database but a CSV file?
 
-4. Jo -look at same website & find a pattern to autommate- look at internal structure of CSV files & how to extract that data
-5. Annett - looking at C3/D3 force charts 
+4.
+* Jo -look at same website & find a pattern to autommate- look at internal structure of CSV files & how to extract that data
+* Annett - looking at C3/D3 force charts 
 
 
+To discuss next time:
 
 Cabana Elastic- for visualisation throughout process
 * https://www.elastic.co/products/kibana
+
+
+SQL database 
+* Further on down the line 
