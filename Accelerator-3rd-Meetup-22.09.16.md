@@ -25,5 +25,6 @@ To do in session:
 Sprint for meetup 4: 
 * The individual service will do mapping of data & put into correct format & send today API in-front of data. Jason API. -Eddie
 * Pick 1 or 2 stories to create a template for stories
+* Get the script off a local machine so we can all access
 
 
