@@ -13,6 +13,6 @@
 | people.id |
 
 | Meeting |
-| : --- |
-| people |
+| :--- |
+| people.id |
 
