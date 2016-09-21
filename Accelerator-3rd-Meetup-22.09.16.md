@@ -11,7 +11,7 @@
 * Will list of data change each quarter
 
 
-To do in session:
+**To do in session:**
 * Folder structure & Organising repo- (Momo & Jo)
 * Adding people (Charlotte)
 * Agreeing a starting domain model (John)
@@ -22,9 +22,18 @@ To do in session:
 
 
 
-Sprint for meetup 4: 
+**Sprint for meetup 4: **
 * The individual service will do mapping of data & put into correct format & send today API in-front of data. Jason API. -Eddie
 * Pick 1 or 2 stories to create a template for stories
 * Get the script off a local machine so we can all access
+
+**To do:**
+* Clone script & test using instructions, if possible create a Readme file to refine documentation (Lucy)
+* Momo push code for script (Charlotte to liaise)
+* Update Github with the projects to have the issues filed in an organised way to have tasks broken down (Charlotte)- get rest of group to review board. Then decide boards to complete in next sprint & assign tasks. 
+* Write a domain model (John) 
+* Continue working on script to clean the data files. Standardising date system.(Jo)
+* Github account & training (Alex)
+* Discuss if any actions can be taken forward for the next sprint (Neil & Annett)
 
 
