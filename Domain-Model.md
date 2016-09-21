@@ -14,5 +14,5 @@
 
 | Meeting |
 | : --- |
-| people
+| people |
 
