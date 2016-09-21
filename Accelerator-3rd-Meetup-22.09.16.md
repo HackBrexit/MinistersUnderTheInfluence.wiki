@@ -20,14 +20,12 @@
 * Assign tasks
 * Clear scope stories
 
-
-
-**Sprint for meetup 4: **
+**Future tasks**
 * The individual service will do mapping of data & put into correct format & send today API in-front of data. Jason API. -Eddie
 * Pick 1 or 2 stories to create a template for stories
 * Get the script off a local machine so we can all access
 
-**To do:**
+**To do for next sprint:**
 * Clone script & test using instructions, if possible create a Readme file to refine documentation (Lucy)
 * Momo push code for script (Charlotte to liaise)
 * Update Github with the projects to have the issues filed in an organised way to have tasks broken down (Charlotte)- get rest of group to review board. Then decide boards to complete in next sprint & assign tasks. 
